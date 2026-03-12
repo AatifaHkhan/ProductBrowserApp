@@ -11,7 +11,7 @@ A Kotlin Multiplatform (KMP) application for Android and iOS that lets users bro
 - **Pagination:** Load more products as the user scrolls when viewing the full catalog (“All” mode).
 - **Category filter:** Filter products by category via chips; categories come from the API where possible.
 - **Product detail:** Tap a product to view its details (title, brand, description, price, rating). Image display uses a placeholder for reliability across platforms.
-- **Data source:** [DummyJSON](https://dummyjson.com) Products API for products, search, categories, and product-by-id.
+- **Data source:** [DummyJSON](https://dummyjson.com/docs/products) Products API for products, search, categories, and product-by-id.
 
 ---
 
